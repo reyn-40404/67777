@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tipSplit">Tip &amp; Split</string>
+    <string name="tip_bill">Bill amount</string>
+    <string name="tip_rate">Tip (%)</string>
+    <string name="tip_people">Number of people</string>
+    <string name="tip_round_up">Round each share up to a whole number</string>
+    <string name="tip_result_tip">Tip: %1$s</string>
+    <string name="tip_result_total">Total: %1$s</string>
+    <string name="tip_result_per_person">Each person pays: %1$s</string>
+    <string name="tip_result_tip_per_person">Tip per person: %1$s</string>
+    <string name="tip_result_effective">Actual tip rate: %1$s%%</string>
+    <string name="tip_rounding_note">Shares are rounded; the sum is off by %1$s</string>
+</resources>

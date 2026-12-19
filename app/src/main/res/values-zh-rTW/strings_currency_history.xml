@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ch_title">匯率走勢</string>
+    <string name="ch_range_1m">1個月</string>
+    <string name="ch_range_3m">3個月</string>
+    <string name="ch_range_6m">6個月</string>
+    <string name="ch_range_1y">1年</string>
+    <string name="ch_range_5y">5年</string>
+    <string name="ch_point">%1$s：1 %2$s = %3$s %4$s</string>
+    <string name="ch_stats">最高 %1$s · 最低 %2$s · 區間漲跌 %3$s</string>
+    <string name="ch_error">無法載入歷史匯率，點一下重試</string>
+    <string name="ch_empty">這組貨幣沒有歷史資料</string>
+    <string name="ch_pick">選擇兩種不同的貨幣即可查看走勢</string>
+    <string name="ch_source">歷史匯率：Frankfurter (frankfurter.dev)</string>
+</resources>

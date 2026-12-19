@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tipSplit">Trinkgeld &amp; Teilen</string>
+    <string name="tip_bill">Rechnungsbetrag</string>
+    <string name="tip_rate">Trinkgeld (%)</string>
+    <string name="tip_people">Anzahl der Personen</string>
+    <string name="tip_round_up">Anteil pro Person auf ganze Zahl aufrunden</string>
+    <string name="tip_result_tip">Trinkgeld: %1$s</string>
+    <string name="tip_result_total">Gesamtbetrag: %1$s</string>
+    <string name="tip_result_per_person">Jede Person zahlt: %1$s</string>
+    <string name="tip_result_tip_per_person">Trinkgeld pro Person: %1$s</string>
+    <string name="tip_result_effective">Tatsächlicher Trinkgeldsatz: %1$s%%</string>
+    <string name="tip_rounding_note">Anteile sind gerundet; die Summe weicht um %1$s ab</string>
+</resources>

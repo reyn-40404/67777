@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ch_title">Rate history</string>
+    <string name="ch_range_1m">1M</string>
+    <string name="ch_range_3m">3M</string>
+    <string name="ch_range_6m">6M</string>
+    <string name="ch_range_1y">1Y</string>
+    <string name="ch_range_5y">5Y</string>
+    <string name="ch_point">%1$s: 1 %2$s = %3$s %4$s</string>
+    <string name="ch_stats">High %1$s · Low %2$s · Change %3$s</string>
+    <string name="ch_error">Could not load rate history. Tap to retry.</string>
+    <string name="ch_empty">No history available for this pair</string>
+    <string name="ch_pick">Pick two different currencies to see the chart</string>
+    <string name="ch_source">Rate history: Frankfurter (frankfurter.dev)</string>
+</resources>

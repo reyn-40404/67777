@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tipSplit">小費分攤</string>
+    <string name="tip_bill">帳單金額</string>
+    <string name="tip_rate">小費比例 (%)</string>
+    <string name="tip_people">分攤人數</string>
+    <string name="tip_round_up">每人金額進位到整數</string>
+    <string name="tip_result_tip">小費：%1$s</string>
+    <string name="tip_result_total">總金額：%1$s</string>
+    <string name="tip_result_per_person">每人應付：%1$s</string>
+    <string name="tip_result_tip_per_person">每人小費：%1$s</string>
+    <string name="tip_result_effective">實際小費比例：%1$s%%</string>
+    <string name="tip_rounding_note">每人金額已四捨五入，合計相差 %1$s</string>
+</resources>

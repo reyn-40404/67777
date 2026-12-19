@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ch_title">Wechselkursverlauf</string>
+    <string name="ch_range_1m">1M</string>
+    <string name="ch_range_3m">3M</string>
+    <string name="ch_range_6m">6M</string>
+    <string name="ch_range_1y">1J</string>
+    <string name="ch_range_5y">5J</string>
+    <string name="ch_point">%1$s: 1 %2$s = %3$s %4$s</string>
+    <string name="ch_stats">Hoch %1$s · Tief %2$s · Änderung %3$s</string>
+    <string name="ch_error">Kursverlauf konnte nicht geladen werden. Zum Wiederholen tippen.</string>
+    <string name="ch_empty">Für dieses Währungspaar liegt kein Verlauf vor</string>
+    <string name="ch_pick">Wähle zwei verschiedene Währungen, um den Verlauf zu sehen</string>
+    <string name="ch_source">Kursverlauf: Frankfurter (frankfurter.dev)</string>
+</resources>

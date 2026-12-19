@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ch_title">汇率走势</string>
+    <string name="ch_range_1m">1个月</string>
+    <string name="ch_range_3m">3个月</string>
+    <string name="ch_range_6m">6个月</string>
+    <string name="ch_range_1y">1年</string>
+    <string name="ch_range_5y">5年</string>
+    <string name="ch_point">%1$s：1 %2$s = %3$s %4$s</string>
+    <string name="ch_stats">最高 %1$s · 最低 %2$s · 区间涨跌 %3$s</string>
+    <string name="ch_error">无法载入历史汇率，点一下重试</string>
+    <string name="ch_empty">这组货币没有历史数据</string>
+    <string name="ch_pick">选择两种不同的货币即可查看走势</string>
+    <string name="ch_source">历史汇率：Frankfurter (frankfurter.dev)</string>
+</resources>

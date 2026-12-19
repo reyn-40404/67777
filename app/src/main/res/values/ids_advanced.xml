@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 進階計算機上下滑動的頁面（歷史紀錄 / 計算機） -->
+    <item name="advanced_pager" type="id" />
+</resources>
